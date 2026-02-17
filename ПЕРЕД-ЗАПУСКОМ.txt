@@ -1,0 +1,2 @@
+sudo dpkg -i cloudflared-linux-amd64.deb
+sudo apt-get -f install -y
